@@ -15,11 +15,13 @@
         "title": "Work in progress",
         "items": [
           {
-            "title": "It Runs in the Household: Mental Health Spillovers of Diabetes in India",
-            "kicker": "With Tanmay Singh"
+            "title": "Religion on Screen: Measuring Secularism in Hindi Cinema",
+            "text": "Hindi cinema is among the most widely watched forms of culture in India, yet there is little systematic data on how it portrays religion. This project builds a new, large-scale dataset of Hindi films from publicly available sources, covering each film's story, characters and production details. It uses AI language models to read and code each film's religious content at scale, producing a consistent, text-based measure across thousands of films. The AI coding is checked against careful human hand-coding of a sample of films, with safeguards against model bias. The aim is a resource that lets researchers track how on-screen portrayals of religion and community have changed over decades, and compare Hindi cinema with other Indian film industries. The dataset is designed to extend to other questions about representation in film, such as gender and caste."
           },
           {
-            "title": "Religion on Screen: Measuring Secularism in Hindi Cinema"
+            "title": "It Runs in the Household: Mental Health Spillovers of Diabetes in India",
+            "kicker": "With Tanmay Singh",
+            "text": "When one family member is diagnosed with a chronic illness, the effects may not stay with that person. This project asks whether a diabetes diagnosis affects the mental health of others in the same household. It uses the SEHAT health module linked to CMIE's Consumer Pyramids Household Survey, a large household panel from India."
           }
         ]
       },
@@ -29,73 +31,37 @@
           {
             "title": "Violence and the Vote: The Impact of Community Violence on Electoral Participation in India",
             "kicker": "M.Sc. thesis, University of Calcutta, 2025 · Supervised by Prof. Sukanta Bhattacharya",
-            "text": "Merges ACLED conflict events with TCPD–ECI election records and finds that political conflict is associated with lower voter turnout, most strongly for demonstrations and political violence."
+            "text": "Does exposure to political conflict change whether people turn out to vote? The thesis merges ACLED conflict-event data for India with TCPD–ECI constituency election records. It finds that political conflict is associated with lower voter turnout, and the association is strongest for demonstrations and political violence."
           }
         ]
       },
       {
-        "title": "Research experience",
+        "title": "Course projects",
         "items": [
           {
-            "title": "Research Assistant to Shagata Mukherjee (University of Southampton)",
-            "kicker": "Centre for Social and Behaviour Change, Ashoka University · Feb 2026 – present",
-            "text": "Clustered randomised field experiment in rural Bihar on son-preference priming and women's bargaining power within the household."
+            "title": "Contractualisation and Wages in Indian Manufacturing",
+            "kicker": "ECO-5401 Econometrics, Ashoka University · 2026",
+            "text": "Does the shift towards contract labour suppress wages in organised manufacturing? Using Annual Survey of Industries 2023–24 firm data (41,700+ observations), the project instruments a firm's contractualisation with the average among its peers in the same 5-digit industry. A one-percentage-point rise in contractualisation lowers daily wages by about ₹2.34, and OLS understates the effect by roughly 43%."
           },
           {
-            "title": "Research Associate",
-            "kicker": "SABAR Institute and Know Your Neighbour, Kolkata · 2024 – present",
-            "text": "Survey design, coordination, analysis and enumerator training (at 12 colleges and universities in Kolkata) for the field studies below."
-          }
-        ]
-      },
-      {
-        "title": "Field research",
-        "items": [
+            "title": "Forecasting India's GVA in Agriculture and Services",
+            "kicker": "ECO-3401 Data Analytics & Machine Learning, Ashoka University · 2026",
+            "text": "Forecasts quarterly gross value added in agriculture and services (FY2011–12 to FY2025–26) with two pipelines: SARIMAX, and an ensemble of XGBoost, LightGBM and Ridge. Using expanding-window cross-validation and block-bootstrapped forecast paths, the ensemble beats standalone SARIMAX in both sectors (cross-validated MAPE of about 4.4% for agriculture and 3.0% for services)."
+          },
           {
-            "title": "Toilet access for women and trans/queer persons in Kolkata",
-            "kicker": "SABAR Institute and Azad Foundation · 2024–25",
-            "text": "7,616 respondents. Research team: survey design, enumerator training and analysis.",
+            "title": "Decision Under Uncertainty: CricPredAI, an IPL Match Simulator",
+            "kicker": "ECO-6810 Computational Thinking & AI for Economists, Ashoka University · 2026",
+            "text": "Simulates Indian Premier League matches ball by ball using XGBoost models trained on every IPL delivery since 2008. The web app lets you pick two elevens and a venue, weights recent form against career records, and runs repeated simulations to produce projected scorecards, so alternative team selections can be compared.",
             "links": [
               {
-                "label": "Report",
-                "url": "https://drive.google.com/file/d/1Yg8Znqj83_I9zZDfHvpz1RR7IvpWwDeP/view"
-              }
-            ]
-          },
-          {
-            "title": "Out-migration in West Bengal",
-            "kicker": "SABAR Institute and Know Your Neighbour · 2025",
-            "text": "7,500+ households; trained 130+ student enumerators. Research team: survey design, enumerator training and analysis.",
-            "links": [
+                "label": "App",
+                "url": "https://cricpredai.streamlit.app/"
+              },
               {
-                "label": "Report",
-                "url": "https://drive.google.com/file/d/1DBYdfHNh2whobVdHCgid3Ay7CeIeeRnc/view"
+                "label": "Code",
+                "url": "https://github.com/annay-de/Decision-under-uncertainty-ML-predictor"
               }
             ]
-          },
-          {
-            "title": "Schooling in Metiabruz, Kolkata",
-            "kicker": "Know Your Neighbour and SABAR Institute · 2025",
-            "text": "2,500+ observations on enrolment, dropout and education spending."
-          },
-          {
-            "title": "Reading habits of middle-school students",
-            "kicker": "SABAR Institute · 2025",
-            "text": "4,300+ students.",
-            "links": [
-              {
-                "label": "Report",
-                "url": "https://drive.google.com/file/d/1MBY4pKdcSrz4SjZ2YTLINOGYoJ0xDOi2/view"
-              }
-            ]
-          },
-          {
-            "title": "Harassment and detention of Bengali-speaking migrant workers",
-            "kicker": "With Calcutta Research Group and Know Your Neighbour · 2025"
-          },
-          {
-            "title": "Pre-recruitment survey of police constable trainees",
-            "kicker": "West Bengal Minorities' Development & Finance Corporation · 2024"
           }
         ]
       },
@@ -104,7 +70,12 @@
         "items": [
           {
             "title": "The Invisible Last Mile: Why SBM-U Must Count Access, Not Just Assets, for Women, Trans and Queer Informal Workers",
-            "kicker": "Policy brief (lead author, with five co-authors) · IEG–IHD Workshop on Digitalising Welfare, 2026"
+            "kicker": "Policy brief (lead author, with five co-authors) · IEG–IHD Workshop on Digitalising Welfare, 2026",
+            "text": "SBM-U certifies public toilets as functional, but not whether the people who depend on them can reach, afford or safely use them. Drawing on a Kolkata survey of 7,616 informal workers, in which 53% of women felt unsafe in public toilets and 72% paid user fees, the brief proposes making menstrual-hygiene, trans-inclusive and disability provisions mandatory in ODF+ scoring, mapping toilets against informal work zones, and piloting a subsidised sanitation pass for registered informal workers."
+          },
+          {
+            "title": "Mapping the Mirage: Why PM SHRI Must Verify School Readiness Before Rewarding It",
+            "kicker": "Policy brief (co-author, with five others) · IEG–IHD Workshop on Digitalising Welfare, 2026"
           },
           {
             "title": "Kobo Toolbox Handbook: A Practical Guide for Survey Design, Data Collection, and Management",
@@ -119,32 +90,54 @@
         ]
       },
       {
-        "title": "Course projects",
+        "title": "Field research",
         "items": [
           {
-            "title": "Contractualisation and Wages in Indian Manufacturing",
-            "kicker": "ECO-5401 Econometrics, Ashoka University · 2026",
-            "text": "IV study using ASI 2023–24 firm data."
-          },
-          {
-            "title": "Forecasting India's GVA in Agriculture and Services",
-            "kicker": "ECO-3401 Data Analytics & Machine Learning, Ashoka University · 2026",
-            "text": "SARIMAX versus a machine-learning ensemble."
-          },
-          {
-            "title": "Decision Under Uncertainty: CricPredAI, an IPL Match Simulator",
-            "kicker": "ECO-6810 Computational Thinking & AI for Economists, Ashoka University · 2026",
-            "text": "Ball-by-ball XGBoost model deployed as a web app.",
+            "title": "Toilet access for women and trans/queer persons in Kolkata",
+            "kicker": "SABAR Institute and Azad Foundation · 2024–25",
+            "text": "Survey of 7,616 respondents (7,578 cis women and 38 trans and queer persons) across all 144 wards of Kolkata, working as street vendors, domestic workers, cab drivers, construction and gig workers. 53% of women felt unsafe in public toilets, 72% paid user fees, 94% found no facility for sanitary-napkin disposal, and 51% said poor toilet access cut their earnings. I worked on survey design, enumerator training and analysis.",
             "links": [
               {
-                "label": "App",
-                "url": "https://cricpredai.streamlit.app/"
-              },
-              {
-                "label": "Code",
-                "url": "https://github.com/annay-de/Decision-under-uncertainty-ML-predictor"
+                "label": "Report",
+                "url": "https://drive.google.com/file/d/1Yg8Znqj83_I9zZDfHvpz1RR7IvpWwDeP/view"
               }
             ]
+          },
+          {
+            "title": "Out-migration in West Bengal",
+            "kicker": "SABAR Institute and Know Your Neighbour · 2025",
+            "text": "Household survey of 7,500+ households on who migrates out of West Bengal, where they go, the work they do, what they send home and their access to welfare, with a focus on economically vulnerable and minority households. Trained 130+ student enumerators; worked on survey design and analysis.",
+            "links": [
+              {
+                "label": "Report",
+                "url": "https://drive.google.com/file/d/1DBYdfHNh2whobVdHCgid3Ay7CeIeeRnc/view"
+              }
+            ]
+          },
+          {
+            "title": "Schooling in Metiabruz, Kolkata",
+            "kicker": "Know Your Neighbour and SABAR Institute · 2025",
+            "text": "Neighbourhood study (2,500+ observations) of enrolment, dropout risk, gendered constraints and household spending on education in a marginalised urban minority locality, aimed at targeting scholarships and school support."
+          },
+          {
+            "title": "Reading habits of middle-school students",
+            "kicker": "SABAR Institute · 2025",
+            "text": "School-based survey of 4,300+ students on reading beyond the syllabus, library access, the home reading environment and screen exposure, to inform low-cost interventions for reading culture and foundational literacy.",
+            "links": [
+              {
+                "label": "Report",
+                "url": "https://drive.google.com/file/d/1MBY4pKdcSrz4SjZ2YTLINOGYoJ0xDOi2/view"
+              }
+            ]
+          },
+          {
+            "title": "Harassment and detention of Bengali-speaking migrant workers",
+            "kicker": "With Calcutta Research Group and Know Your Neighbour · 2025",
+            "text": "Documents the harassment, detention and citizenship-related vulnerability of Bengali-speaking migrant workers in other Indian states, compiling field evidence, incident reports and legal references."
+          },
+          {
+            "title": "Pre-recruitment survey of police constable trainees",
+            "kicker": "West Bengal Minorities' Development & Finance Corporation · 2024"
           }
         ]
       }
@@ -159,8 +152,29 @@
           {
             "title": "Spatial Economics (ECO-3509, undergraduate)",
             "kicker": "Graduate Assistant to Prof. Priyam Verma · Ashoka University · Monsoon 2026",
-            "text": "Prepared the course's MATLAB and QGIS teaching materials, including a MATLAB workshop designed from scratch (slides, practical scripts and lecture plan).",
-            "links": []
+            "text": "Prepared the course's MATLAB and QGIS teaching materials, including a MATLAB workshop designed from scratch (slides, practical scripts and lecture plan). The QGIS session was co-taught with Rohit James Joseph.",
+            "links": [
+              {
+                "label": "MATLAB",
+                "url": "assets/teaching/Intro_to_MATLAB_for_Spatial_Economics.pdf",
+                "group": "Slides"
+              },
+              {
+                "label": "QGIS",
+                "url": "assets/teaching/Intro_to_QGIS_for_Spatial_Economics.pdf",
+                "group": "Slides"
+              },
+              {
+                "label": "MATLAB",
+                "url": "https://drive.google.com/drive/folders/15PGlxXVjNadLiTXL9x_-ybRwsAXsnpGa?usp=sharing",
+                "group": "Materials"
+              },
+              {
+                "label": "QGIS",
+                "url": "https://drive.google.com/drive/folders/1HFZ5RsKSjXZkGmj_VXhm-7JbYS9CfqZE?usp=sharing",
+                "group": "Materials"
+              }
+            ]
           }
         ]
       },

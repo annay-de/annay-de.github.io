@@ -4878,3 +4878,16 @@ html[data-theme="dark"] .link-menu-panel {
 .cv-btn.primary { background: transparent; color: var(--text); }
 .cv-btn.primary:hover, .cv-btn.primary:focus-visible { background: var(--text); color: var(--surface); }
 .cv-updated { font-size: 0.76rem; }
+
+/* Theme switch: just the button, no box around it */
+.theme-toggle,
+.theme-toggle:hover {
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.theme-toggle:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
