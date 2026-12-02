@@ -294,10 +294,13 @@
           {
             "title": "Summer incubatee, Infoedge Centre for Entrepreneurship",
             "text": "I have been selected as a summer incubatee for the Infoedge Centre for Entrepreneurship for Ashoka University's summer incubation programme, where I am developing my machine learning decision simulator around Indian Premier League teams: CricPredAI. Check it out, simulate, have fun, and send any feedback or criticism you might have.",
-            "links": [
+            "links": [],
+            "slides": [
               {
-                "label": "Open CricPredAI",
-                "url": "https://cricpredai.streamlit.app/"
+                "title": "CricPredAI",
+                "meta": "Live app · IPL match simulator",
+                "url": "https://cricpredai.streamlit.app/",
+                "image": "assets/cricpredai.jpg"
               }
             ]
           }
