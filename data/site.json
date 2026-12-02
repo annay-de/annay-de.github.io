@@ -1,22 +1,21 @@
 {
   "nav": {
     "brand": "Annay De",
-    "caption": "Junior Research Fellow, Ashoka University",
+    "caption": "PhD Student, Department of Economics, Ashoka University",
     "labels": {
       "home": "Home",
-      "teaching": "Teaching",
-      "cv": "Résumé",
-      "writings": "Writings/Publications",
       "projects": "Research",
-      "blog": "Blog",
-      "more": "More"
+      "teaching": "Teaching",
+      "writings": "Writing",
+      "cv": "CV",
+      "blog": "Blog"
     }
   },
   "home": {
     "heading": "Annay De",
     "roles": [
       {
-        "prefix": "Junior Research Fellow, ",
+        "prefix": "PhD Student, Department of Economics, ",
         "text": "Ashoka University",
         "url": "https://www.ashoka.edu.in/"
       },
@@ -27,22 +26,28 @@
       }
     ],
     "bio": [
-      "I am fascinated by how data and mathematics can be used to explain everything around us. I am interested in empirically exploring Development, Behavioural, Experimental, Political Economics, and understanding the theoretical and statistical methods developing Artificial Intelligence and Machine Learning."
+      "I am a PhD student in Economics at Ashoka University, supported by the Axis Bank–Ashoka Junior Research Fellowship. My research interests are development economics, applied econometrics and machine learning, political economy, and experiments, with a focus on India.",
+      "Before Ashoka, I completed an M.Sc. in Economics at the University of Calcutta, and since 2024 I have worked on large field surveys in West Bengal as a Research Associate with the SABAR Institute and Know Your Neighbour. Outside economics, I am an avid quizzer."
     ],
-    "endeavoursTitle": "Current Endeavours",
+    "endeavoursTitle": "Current work",
     "portrait": {
       "src": "assets/annay-de-portrait.jpg",
       "alt": "Portrait of Annay De",
       "caption": "annay.de_phd25@ashoka.edu.in",
-      "captionUrl": "https://mail.google.com/mail/?view=cm&fs=1&to=annay.de_phd25@ashoka.edu.in"
+      "captionUrl": "mailto:annay.de_phd25@ashoka.edu.in"
+    },
+    "cvLink": {
+      "label": "CV (PDF)",
+      "url": "assets/Annay_De_CV.pdf"
     }
   },
   "cv": {
-    "embedUrl": "https://drive.google.com/file/d/1eJYuDtxJjP6vvHT2pAY1KyKwunM-Mu-L/preview"
+    "pdf": "assets/Annay_De_CV.pdf",
+    "updated": "December 2026"
   },
   "footer": {
     "email": "annay.de_phd25@ashoka.edu.in  ●  mailboxannay@gmail.com",
-    "note": "Last updated July 2026",
+    "note": "Last updated December 2026",
     "social": [
       {
         "label": "LinkedIn",

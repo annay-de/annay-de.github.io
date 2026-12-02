@@ -4,11 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Research | Annay De</title>
-  <meta name="description" content="Field research, policy studies, machine learning, and quantitative economics research by Annay De.">
+  <meta name="description" content="Publications, work in progress, field research and policy writing by Annay De, PhD student in Economics at Ashoka University.">
   <meta property="og:title" content="Research | Annay De">
-  <meta property="og:description" content="Field research, policy studies, machine learning, and quantitative economics research.">
+  <meta property="og:description" content="Publications, work in progress, field research and policy writing by Annay De, PhD student in Economics at Ashoka University.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/annay-de-portrait.jpg">
+  <meta property="og:image" content="https://annay-de.github.io/assets/annay-de-portrait.jpg">
+  <meta property="og:url" content="https://annay-de.github.io/projects.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://annay-de.github.io/projects.html">
   <link rel="stylesheet" href="style.css">
   <script>
     (function () {
@@ -34,12 +37,11 @@
       </button>
       <div class="nav-links" id="primary-menu">
         <a class="nav-link" data-nav="home" href="index.html"><span>Home</span></a>
-        <a class="nav-link" data-nav="teaching" href="teaching.html"><span>Teaching</span></a>
-        <a class="nav-link" data-nav="cv" href="cv.html"><span>Résumé</span></a>
-        <a class="nav-link" data-nav="writings" href="writings.html"><span>Writings/Publications</span></a>
         <a class="nav-link" data-nav="projects" href="projects.html"><span>Research</span></a>
+        <a class="nav-link" data-nav="teaching" href="teaching.html"><span>Teaching</span></a>
+        <a class="nav-link" data-nav="writings" href="writings.html"><span>Writing</span></a>
+        <a class="nav-link" data-nav="cv" href="cv.html"><span>CV</span></a>
         <a class="nav-link" data-nav="blog" href="blog.html"><span>Blog</span></a>
-        <a class="nav-link" data-nav="more" href="more.html"><span>More</span></a>
         <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
           <span class="theme-toggle-core" aria-hidden="true"></span>
         </button>
@@ -54,59 +56,7 @@
       </div>
     </header>
 
-    <div id="page-sections">
-    <section id="quantitative-projects" class="content-section reveal">
-      <h2 class="section-title">Quantitative and machine learning research</h2>
-      <div class="plain-list">
-        <article class="project-card">
-          <div class="project-kicker">For Eco-6810, Computational Thinking and Artificial Intelligence for Economists, Ashoka University</div>
-          <h3>Decision under Uncertainty: Squad Allocation and Match Simulation Engine</h3>
-          <p>Probabilistic ball-by-ball Indian Premier League simulation engine trained on 288,051 deliveries across 1,212 matches from 2008 to 2026 and 11 outcome classes. Its modern-profile XGBoost model achieved 1.8293 log-loss versus a 1.8767 empirical baseline, about a 2.5% improvement. The Streamlit app supports recency-weighted and lifetime modes, venue and matchup calibration, batting-position effectiveness, phase-aware bowling allocation, repeated simulations, and complete projected scorecards for comparing alternative elevens.</p>
-          <div class="link-row"><a class="action-link" href="https://cricpredai.streamlit.app/" target="_blank" rel="noreferrer">Website</a></div>
-        </article>
-        <article class="project-card">
-          <div class="project-kicker">For Eco-3401, Data Analytics and Machine Learning, Ashoka University</div>
-          <h3>Forecasting India's Gross Value Added: Agriculture and Services Sectors</h3>
-          <p>Dual forecasting pipeline using Sarimax and a machine learning ensemble with XGBoost, LightGBM, and Ridge, weighted 0.4:0.4:0.2, on 58 quarterly observations from financial year 2011-12 to 2025-26. Implemented expanding-window cross-validation and Moving Block Bootstrap with 1,000 trajectories. Ensemble cross-validation mean absolute percentage error was about 4.4% for agriculture and 3.0% for services, outperforming standalone Sarimax on both sectors.</p>
-        </article>
-        <article class="project-card">
-          <div class="project-kicker">For Eco-5401, Econometrics, Ashoka University</div>
-          <h3>Contractualisation and Wage Differences in Indian Manufacturing</h3>
-          <p>Used firm-level Annual Survey of Industries 2023-24 data with more than 41,700 observations to test whether contractualisation suppresses wages in organised manufacturing. Instrumental variable and two-stage least squares estimation instrumented firm-level contractualisation with peer-average contractualisation at the 5-digit industrial classification level. A 1 percentage point rise in contractualisation reduced daily wages by Rs. 2.34, significant at 1%; ordinary least squares underestimated this effect by about 42.8%.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="content-section reveal">
-      <h2 class="section-title">Field research and policy studies</h2>
-      <div class="plain-list">
-        <article class="project-card">
-          <div class="project-kicker">With Azad Foundation and Sabar Institute &middot; 2024</div>
-          <h3>Access to Public Toilets for Women and Trans/Queer Persons in Kolkata</h3>
-          <p>One of Kolkata's largest gendered sanitation studies. 7,578 cis women and 38 trans/queer persons were surveyed by more than 300 trained student investigators from eight colleges and two universities. Key findings: 72% of women paid to access public toilets; 53% reported absent locks; 38% of trans/queer respondents reported harassment; 51% felt inadequate sanitation affected their ability to work and earn. The study received extensive media coverage and contributed to policy discussions on gender-sensitive sanitation and women's labour-force participation.</p>
-        </article>
-        <article class="project-card">
-          <div class="project-kicker">Know Your Neighbour &middot; 2025</div>
-          <h3>Migration Study in West Bengal</h3>
-          <p>Large-scale empirical study of out-migration based on more than 7,500 household-level observations. Documented migrant profiles, destination choices, occupational mobility, remittance behaviour, and welfare access, addressing a major data gap on internal migration, particularly among economically vulnerable and minority households.</p>
-        </article>
-        <article class="project-card">
-          <div class="project-kicker">Calcutta Research Group and Know Your Neighbour &middot; 2025</div>
-          <h3>Continuing Persecution of Bengali-Speaking Migrant Workers</h3>
-          <p>Research and advocacy initiative documenting harassment, detention, and citizenship-related vulnerability of Bengali-speaking migrant workers across Indian states. Compiled field evidence, incident reports, and legal references. The press intervention received significant media and policy attention.</p>
-        </article>
-        <article class="project-card">
-          <div class="project-kicker">Know Your Neighbour and Sabar Institute &middot; 2025</div>
-          <h3>Status of Education in Metiabruz, Kolkata</h3>
-          <p>Neighbourhood-level education study based on more than 2,500 observations covering enrolment, dropout risks, gendered constraints, and household expenditure on education in a marginalised urban minority locality. Produced actionable evidence for targeted scholarships and school-support programmes.</p>
-        </article>
-        <article class="project-card">
-          <div class="project-kicker">Sabar Institute &middot; 2025</div>
-          <h3>Reading Habits in Middle Schoolers</h3>
-          <p>School-based study covering more than 4,300 students examining non-curricular reading, library access, home reading environments, and screen exposure. Generated evidence for low-cost school interventions to strengthen reading culture and foundational literacy.</p>
-        </article>
-      </div>
-    </section>
+    <div id="page-sections"><section class="content-section reveal"><h2 class="section-title">Publications</h2><div class="plain-list"><article class="publication-item"><h3>Instability and Growth Dynamics in West Bengal's Foodgrain Sector <span class="status-tag">Forthcoming</span></h3><div class="publication-meta">With Sajal Jana · <em>Journal of Agricultural Development and Policy</em></div></article></div></section><section class="content-section reveal"><h2 class="section-title">Work in progress</h2><div class="plain-list"><article class="publication-item"><h3>It Runs in the Household: Mental Health Spillovers of Diabetes in India</h3><div class="publication-meta">With Tanmay Singh</div></article><article class="publication-item"><h3>Religion on Screen: Measuring Secularism in Hindi Cinema</h3></article></div></section><section class="content-section reveal"><h2 class="section-title">Master's thesis</h2><div class="plain-list"><article class="publication-item"><h3>Violence and the Vote: The Impact of Community Violence on Electoral Participation in India</h3><div class="publication-meta">M.Sc. thesis, University of Calcutta, 2025 · Supervised by Prof. Sukanta Bhattacharya</div><p>Merges ACLED conflict events with TCPD–ECI election records and finds that political conflict is associated with lower voter turnout, most strongly for demonstrations and political violence.</p></article></div></section><section class="content-section reveal"><h2 class="section-title">Research experience</h2><div class="plain-list"><article class="publication-item"><h3>Research Assistant to Shagata Mukherjee (University of Southampton)</h3><div class="publication-meta">Centre for Social and Behaviour Change, Ashoka University · Feb 2026 – present</div><p>Clustered randomised field experiment in rural Bihar on son-preference priming and women's bargaining power within the household.</p></article><article class="publication-item"><h3>Research Associate</h3><div class="publication-meta">SABAR Institute and Know Your Neighbour, Kolkata · 2024 – present</div><p>Survey design, coordination, analysis and enumerator training (at 12 colleges and universities in Kolkata) for the field studies below.</p></article></div></section><section class="content-section reveal"><h2 class="section-title">Field research</h2><div class="plain-list"><article class="publication-item"><h3>Toilet access for women and trans/queer persons in Kolkata</h3><div class="publication-meta">SABAR Institute and Azad Foundation · 2024–25</div><p>7,616 respondents. Research team: survey design, enumerator training and analysis.</p><div class="link-row"><a class="action-link" href="https://drive.google.com/file/d/1Yg8Znqj83_I9zZDfHvpz1RR7IvpWwDeP/view" target="_blank" rel="noreferrer">Report<span class="ext" aria-hidden="true">↗</span></a></div></article><article class="publication-item"><h3>Out-migration in West Bengal</h3><div class="publication-meta">SABAR Institute and Know Your Neighbour · 2025</div><p>7,500+ households; trained 130+ student enumerators. Research team: survey design, enumerator training and analysis.</p><div class="link-row"><a class="action-link" href="https://drive.google.com/file/d/1DBYdfHNh2whobVdHCgid3Ay7CeIeeRnc/view" target="_blank" rel="noreferrer">Report<span class="ext" aria-hidden="true">↗</span></a></div></article><article class="publication-item"><h3>Schooling in Metiabruz, Kolkata</h3><div class="publication-meta">Know Your Neighbour and SABAR Institute · 2025</div><p>2,500+ observations on enrolment, dropout and education spending.</p></article><article class="publication-item"><h3>Reading habits of middle-school students</h3><div class="publication-meta">SABAR Institute · 2025</div><p>4,300+ students.</p><div class="link-row"><a class="action-link" href="https://drive.google.com/file/d/1MBY4pKdcSrz4SjZ2YTLINOGYoJ0xDOi2/view" target="_blank" rel="noreferrer">Report<span class="ext" aria-hidden="true">↗</span></a></div></article><article class="publication-item"><h3>Harassment and detention of Bengali-speaking migrant workers</h3><div class="publication-meta">With Calcutta Research Group and Know Your Neighbour · 2025</div></article><article class="publication-item"><h3>Pre-recruitment survey of police constable trainees</h3><div class="publication-meta">West Bengal Minorities' Development &amp; Finance Corporation · 2024</div></article></div></section><section class="content-section reveal"><h2 class="section-title">Policy briefs and guides</h2><div class="plain-list"><article class="publication-item"><h3>The Invisible Last Mile: Why SBM-U Must Count Access, Not Just Assets, for Women, Trans and Queer Informal Workers</h3><div class="publication-meta">Policy brief (lead author, with five co-authors) · IEG–IHD Workshop on Digitalising Welfare, 2026</div></article><article class="publication-item"><h3>Kobo Toolbox Handbook: A Practical Guide for Survey Design, Data Collection, and Management</h3><div class="publication-meta">SABAR Institute · 2025</div><div class="link-row"><a class="action-link" href="https://drive.google.com/file/d/1U2HcoF9sh7ehZCVmj8JUtHtH80ibXa8N/view" target="_blank" rel="noreferrer">Handbook<span class="ext" aria-hidden="true">↗</span></a></div></article></div></section><section class="content-section reveal"><h2 class="section-title">Course projects</h2><div class="plain-list"><article class="publication-item"><h3>Contractualisation and Wages in Indian Manufacturing</h3><div class="publication-meta">ECO-5401 Econometrics, Ashoka University · 2026</div><p>IV study using ASI 2023–24 firm data.</p></article><article class="publication-item"><h3>Forecasting India's GVA in Agriculture and Services</h3><div class="publication-meta">ECO-3401 Data Analytics &amp; Machine Learning, Ashoka University · 2026</div><p>SARIMAX versus a machine-learning ensemble.</p></article><article class="publication-item"><h3>Decision Under Uncertainty: CricPredAI, an IPL Match Simulator</h3><div class="publication-meta">ECO-6810 Computational Thinking &amp; AI for Economists, Ashoka University · 2026</div><p>Ball-by-ball XGBoost model deployed as a web app.</p><div class="link-row"><a class="action-link" href="https://cricpredai.streamlit.app/" target="_blank" rel="noreferrer">App<span class="ext" aria-hidden="true">↗</span></a><span class="link-sep" aria-hidden="true">·</span><a class="action-link" href="https://github.com/annay-de/Decision-under-uncertainty-ML-predictor" target="_blank" rel="noreferrer">Code<span class="ext" aria-hidden="true">↗</span></a></div></article></div></section>
     </div>
   </main>
 
@@ -115,9 +65,9 @@
       <div class="footer-links" aria-label="Social links">
         <a href="https://www.linkedin.com/in/annayde" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a>
         <a href="https://github.com/annay-de" target="_blank" rel="noreferrer" aria-label="GitHub">gh</a>
-        <span class="disabled" aria-label="X / Twitter">x</span>
+        <a href="https://x.com/AnnayDe_" target="_blank" rel="noreferrer" aria-label="X / Twitter">x</a>
       </div>
-      <div class="footer-bottom"><strong>annay.de_phd25@ashoka.edu.in</strong> - Last updated May 2026</div>
+      <div class="footer-bottom"><strong class="footer-email">annay.de_phd25@ashoka.edu.in</strong> <span class="footer-sep" aria-hidden="true">●</span> <strong class="footer-email">mailboxannay@gmail.com</strong> - Last updated December 2026</div>
     </div>
   </footer>
   <script src="script.js"></script>
