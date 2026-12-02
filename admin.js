@@ -1052,7 +1052,7 @@
       setStatus("Uploading CV…", "info");
       try {
         await replaceRepoFile(site.cv.pdf, file, "Update CV PDF");
-        setStatus("CV replaced. Remember to update the “Last updated” text and save site settings.", "ok");
+        setStatus("CV replaced.", "ok");
       } catch (error) {
         setStatus("CV upload failed: " + error.message, "error");
       }
