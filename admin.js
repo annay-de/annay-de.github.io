@@ -21,7 +21,8 @@
   const PAGE_KEYS = [
     { key: "projects", label: "Research" },
     { key: "teaching", label: "Teaching" },
-    { key: "writings", label: "Writing" }
+    { key: "writings", label: "Writing" },
+    { key: "more", label: "Et alia" }
   ];
 
   const state = {
@@ -992,7 +993,8 @@
       ["teaching", "Teaching tab"],
       ["writings", "Writing tab"],
       ["cv", "CV tab"],
-      ["blog", "Blog tab"]
+      ["blog", "Blog tab"],
+      ["more", "Et alia tab"]
     ];
     site.nav.hidden = Array.isArray(site.nav.hidden) ? site.nav.hidden : [];
     const visibility = el("div", { class: "field" }, [el("span", { class: "field-label", text: "Show in menu (unticked tabs are hidden; the page still works by its URL)" })]);

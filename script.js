@@ -481,7 +481,7 @@
               })
               .join("");
             const bio = (home.bio || []).map((part) => "<p>" + formatInline(part) + "</p>").join("");
-            const cvUrl = (data.cv && data.cv.pdf) || (home.cvLink && home.cvLink.url) || "";
+            const cvUrl = home.cvLink ? home.cvLink.url || (data.cv && data.cv.pdf) || "" : "";
             const cvLink = cvUrl
               ? '<p class="home-actions"><a class="cv-btn" href="' + escapeHtml(cvUrl) + '">' +
                 escapeHtml((home.cvLink && home.cvLink.label) || "CV (PDF)") + "</a></p>"
