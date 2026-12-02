@@ -994,6 +994,20 @@
       ["cv", "CV tab"],
       ["blog", "Blog tab"]
     ];
+    site.nav.hidden = Array.isArray(site.nav.hidden) ? site.nav.hidden : [];
+    const visibility = el("div", { class: "field" }, [el("span", { class: "field-label", text: "Show in menu (unticked tabs are hidden; the page still works by its URL)" })]);
+    const toggles = el("div", { class: "nav-toggles" });
+    labelDefs.filter(([key]) => key !== "home").forEach(([key, label]) => {
+      const box = el("input", { type: "checkbox" });
+      box.checked = !site.nav.hidden.includes(key);
+      box.addEventListener("change", () => {
+        site.nav.hidden = site.nav.hidden.filter((k) => k !== key);
+        if (!box.checked) site.nav.hidden.push(key);
+      });
+      toggles.appendChild(el("label", { class: "check-field" }, [box, el("span", { text: label.replace(" tab", "") })]));
+    });
+    visibility.appendChild(toggles);
+    navCard.appendChild(visibility);
     for (let i = 0; i < labelDefs.length; i += 2) {
       const pair = labelDefs.slice(i, i + 2).map(([key, label]) =>
         field(label, textInput(site.nav.labels[key], "", (value) => {

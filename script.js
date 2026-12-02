@@ -412,6 +412,13 @@
           const captionEl = document.querySelector(".nav-caption");
           if (brandEl && data.nav.brand) brandEl.textContent = data.nav.brand;
           if (captionEl && data.nav.caption) captionEl.textContent = data.nav.caption;
+          /* Tabs listed in nav.hidden stay out of the menu (pages remain
+             reachable by URL); anything not listed is shown. */
+          if (Array.isArray(data.nav.hidden)) {
+            document.querySelectorAll(".site-nav [data-nav]").forEach((link) => {
+              link.hidden = data.nav.hidden.includes(link.dataset.nav);
+            });
+          }
           if (data.nav.labels) {
             document.querySelectorAll("[data-nav]").forEach((link) => {
               const label = data.nav.labels[link.dataset.nav];

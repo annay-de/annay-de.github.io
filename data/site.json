@@ -9,7 +9,10 @@
       "writings": "Writing",
       "cv": "CV",
       "blog": "Blog"
-    }
+    },
+    "hidden": [
+      "blog"
+    ]
   },
   "home": {
     "heading": "Annay De",
