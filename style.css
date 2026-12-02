@@ -4860,36 +4860,21 @@ html[data-theme="dark"] .link-menu-panel {
 /* ------------------------------------------------------------------ */
 
 .status-tag {
-  display: inline-block;
-  margin-left: 0.45rem;
-  padding: 0.08rem 0.42rem 0.1rem;
-  border: 1px solid currentColor;
-  color: var(--accent);
+  margin-left: 0.35rem;
+  color: var(--muted);
   font-family: var(--font-ui);
-  font-size: 0.62rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  line-height: 1.4;
-  text-transform: uppercase;
-  vertical-align: 0.18em;
-  white-space: nowrap;
+  font-size: 0.8rem;
+  font-style: italic;
+  font-weight: 500;
 }
 
-/* ------------------------------------------------------------------ */
-/* Sharp edges everywhere (design rule). Only the theme-toggle dot,    */
-/* an icon rather than a box, stays round.                             */
-/* ------------------------------------------------------------------ */
-
-*,
-*::before,
-*::after {
-  border-radius: 0 !important;
-}
-
-.theme-toggle-core,
-.theme-toggle-core::after {
-  border-radius: 999px !important;
-}
 
 .nav-toggles { display: flex; flex-wrap: wrap; gap: 0.2rem 1.4rem; }
 .nav-toggles .check-field { margin: 0.2rem 0; }
+
+/* CV page refinements: smaller outlined buttons, placed under the PDF */
+.cv-actions { margin: 0.9rem 0 0; gap: 0.45rem; }
+.cv-btn { padding: 0.34rem 0.75rem; font-size: 0.74rem; font-weight: 600; }
+.cv-btn.primary { background: transparent; color: var(--text); }
+.cv-btn.primary:hover, .cv-btn.primary:focus-visible { background: var(--text); color: var(--surface); }
+.cv-updated { font-size: 0.76rem; }
