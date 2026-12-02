@@ -347,6 +347,26 @@
     });
   }
 
+  /* Small first-slide previews (e.g. quizzes on SlideShare), each linking out. */
+  function renderSlideThumbs(slides) {
+    if (!Array.isArray(slides) || !slides.length) return "";
+    return (
+      '<div class="slide-thumbs">' +
+      slides
+        .filter((slide) => slide && slide.url && /^https?:\/\//.test(slide.url))
+        .map(
+          (slide) =>
+            '<a class="slide-thumb" href="' + escapeHtml(slide.url) + '" target="_blank" rel="noopener">' +
+            (slide.image ? '<img src="' + escapeHtml(slide.image) + '" alt="" loading="lazy" width="640" height="360">' : "") +
+            '<span class="slide-thumb-title">' + escapeHtml(slide.title || "") + "</span>" +
+            (slide.meta ? '<span class="slide-thumb-meta">' + escapeHtml(slide.meta) + "</span>" : "") +
+            "</a>"
+        )
+        .join("") +
+      "</div>"
+    );
+  }
+
   function renderPageItem(item) {
     const paragraphs = String(item.text || "")
       .split(/\n\s*\n/)
@@ -364,6 +384,7 @@
       (item.kicker ? '<div class="publication-meta">' + formatInline(item.kicker) + "</div>" : "") +
       (item.meta ? '<div class="list-meta">' + formatInline(item.meta) + "</div>" : "") +
       paragraphs +
+      renderSlideThumbs(item.slides) +
       renderLinks(item.links) +
       "</article>"
     );
@@ -555,6 +576,27 @@
   }
 
   setActiveNav();
+  /* Every link opens in a new tab, except moving between the site's own
+     pages (the nav bar and brand), in-page anchors, and email links. */
+  function setupNewTabLinks() {
+    if (/admin\.html$/.test(location.pathname)) return;
+    const apply = (scope) => {
+      scope.querySelectorAll("a[href]").forEach((a) => {
+        const href = a.getAttribute("href") || "";
+        if (!href || href.startsWith("#") || /^(mailto|tel|javascript):/i.test(href)) return;
+        if (a.closest(".site-nav, .nav-brand, .brand")) return;
+        a.target = "_blank";
+        const rel = new Set((a.rel || "").split(/\s+/).filter(Boolean));
+        rel.add("noopener");
+        a.rel = [...rel].join(" ");
+      });
+    };
+    apply(document);
+    new MutationObserver((records) => {
+      records.forEach((r) => r.addedNodes.forEach((n) => { if (n.nodeType === 1) apply(n.matches && n.matches("a") ? n.parentNode || n : n); }));
+    }).observe(document.body, { childList: true, subtree: true });
+  }
+
   setupNavSwap();
   setupLinkMenus();
   setupTheme();
@@ -567,6 +609,7 @@
   hydratePages();
   hydrateSite();
   setupEmailCopy();
+  setupNewTabLinks();
   setNavState();
   window.addEventListener("scroll", setNavState, { passive: true });
 })();

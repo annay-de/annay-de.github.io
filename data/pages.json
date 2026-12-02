@@ -304,12 +304,37 @@
         ]
       },
       {
-        "title": "Quizzing and debate",
+        "title": "Quizzing etc.",
         "items": [
           {
             "title": "Quizzing, debate, and academic competitions",
             "text": "I have been extremely active in extracurricular activities with 35+ awards across quizzes, debates, research paper competitions, data analyses, case study competitions, and so on. Having been an avid quizzer for almost 15 years now, I have won awards representing my school, college, and university.\n\nI was the founder and secretary of the quiz club at my university, Dead Quizzers Society. I am also currently the president of the Quizzing Club at Ashoka University. I host regular quizzes.",
-            "links": []
+            "links": [
+              {
+                "label": "SlideShare",
+                "url": "https://www.slideshare.net/AnnayDe2?tab=presentations"
+              }
+            ],
+            "slides": [
+              {
+                "title": "Cabbages to Kings: An Experiment in Quizzing",
+                "meta": "General quiz · Ashoka University · March 2026",
+                "url": "https://www.slideshare.net/slideshow/cabbages-to-kings-an-experiment-in-quizzing-general-quiz-ashoka-university/286830251",
+                "image": "assets/quiz/cabbages-to-kings.jpg"
+              },
+              {
+                "title": "Geopolitics Quiz",
+                "meta": "Ashoka University · November 2025",
+                "url": "https://www.slideshare.net/slideshow/geopolitics-quiz-ashoka-university-6th-november-2025/286830202",
+                "image": "assets/quiz/geopolitics-quiz.jpg"
+              },
+              {
+                "title": "QuizCeption 2024: Final round",
+                "meta": "Quizmaster",
+                "url": "https://www.slideshare.net/slideshow/quizception-final-round-2024-qm-annay-de/273689858",
+                "image": "assets/quiz/quizception-final-2024.jpg"
+              }
+            ]
           }
         ]
       },
