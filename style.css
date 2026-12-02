@@ -4890,3 +4890,6 @@ html[data-theme="dark"] .link-menu-panel {
 .theme-toggle-core::after {
   border-radius: 999px !important;
 }
+
+.nav-toggles { display: flex; flex-wrap: wrap; gap: 0.2rem 1.4rem; }
+.nav-toggles .check-field { margin: 0.2rem 0; }
