@@ -3,65 +3,149 @@
     "title": "Research",
     "sections": [
       {
-        "title": "Quantitative and machine learning research",
+        "title": "Publications",
         "items": [
           {
-            "kicker": "For Eco-6810, Computational Thinking and Artificial Intelligence for Economists, Ashoka University",
-            "title": "Decision under Uncertainty: Squad Allocation and Match Simulation Engine",
-            "text": "Probabilistic ball-by-ball Indian Premier League simulation engine trained on 288,051 deliveries across 1,212 matches from 2008 to 2026 and 11 outcome classes. Its modern-profile XGBoost model achieved 1.8293 log-loss versus a 1.8767 empirical baseline, about a 2.5% improvement. The Streamlit app supports recency-weighted and lifetime modes, venue and matchup calibration, batting-position effectiveness, phase-aware bowling allocation, repeated simulations, and complete projected scorecards for comparing alternative elevens.",
-            "links": [
-              {
-                "label": "Website",
-                "url": "https://cricpredai.streamlit.app/"
-              }
-            ]
-          },
-          {
-            "kicker": "For Eco-3401, Data Analytics and Machine Learning, Ashoka University",
-            "title": "Forecasting India's Gross Value Added: Agriculture and Services Sectors",
-            "text": "Dual forecasting pipeline using Sarimax and a machine learning ensemble with XGBoost, LightGBM, and Ridge, weighted 0.4:0.4:0.2, on 58 quarterly observations from financial year 2011-12 to 2025-26. Implemented expanding-window cross-validation and Moving Block Bootstrap with 1,000 trajectories. Ensemble cross-validation mean absolute percentage error was about 4.4% for agriculture and 3.0% for services, outperforming standalone Sarimax on both sectors.",
-            "links": []
-          },
-          {
-            "kicker": "For Eco-5401, Econometrics, Ashoka University",
-            "title": "Contractualisation and Wage Differences in Indian Manufacturing",
-            "text": "Used firm-level Annual Survey of Industries 2023-24 data with more than 41,700 observations to test whether contractualisation suppresses wages in organised manufacturing. Instrumental variable and two-stage least squares estimation instrumented firm-level contractualisation with peer-average contractualisation at the 5-digit industrial classification level. A 1 percentage point rise in contractualisation reduced daily wages by Rs. 2.34, significant at 1%; ordinary least squares underestimated this effect by about 42.8%.",
-            "links": []
+            "title": "Instability and Growth Dynamics in West Bengal's Foodgrain Sector",
+            "kicker": "With Sajal Jana · *Journal of Agricultural Development and Policy*",
+            "status": "Forthcoming"
           }
         ]
       },
       {
-        "title": "Field research and policy studies",
+        "title": "Work in progress",
         "items": [
           {
-            "kicker": "With Azad Foundation and Sabar Institute · 2024",
-            "title": "Access to Public Toilets for Women and Trans/Queer Persons in Kolkata",
-            "text": "One of Kolkata's largest gendered sanitation studies. 7,578 cis women and 38 trans/queer persons were surveyed by more than 300 trained student investigators from eight colleges and two universities. Key findings: 72% of women paid to access public toilets; 53% reported absent locks; 38% of trans/queer respondents reported harassment; 51% felt inadequate sanitation affected their ability to work and earn. The study received extensive media coverage and contributed to policy discussions on gender-sensitive sanitation and women's labour-force participation.",
-            "links": []
+            "title": "It Runs in the Household: Mental Health Spillovers of Diabetes in India",
+            "kicker": "With Tanmay Singh"
           },
           {
-            "kicker": "Know Your Neighbour · 2025",
-            "title": "Migration Study in West Bengal",
-            "text": "Large-scale empirical study of out-migration based on more than 7,500 household-level observations. Documented migrant profiles, destination choices, occupational mobility, remittance behaviour, and welfare access, addressing a major data gap on internal migration, particularly among economically vulnerable and minority households.",
-            "links": []
+            "title": "Religion on Screen: Measuring Secularism in Hindi Cinema"
+          }
+        ]
+      },
+      {
+        "title": "Master's thesis",
+        "items": [
+          {
+            "title": "Violence and the Vote: The Impact of Community Violence on Electoral Participation in India",
+            "kicker": "M.Sc. thesis, University of Calcutta, 2025 · Supervised by Prof. Sukanta Bhattacharya",
+            "text": "Merges ACLED conflict events with TCPD–ECI election records and finds that political conflict is associated with lower voter turnout, most strongly for demonstrations and political violence."
+          }
+        ]
+      },
+      {
+        "title": "Research experience",
+        "items": [
+          {
+            "title": "Research Assistant to Shagata Mukherjee (University of Southampton)",
+            "kicker": "Centre for Social and Behaviour Change, Ashoka University · Feb 2026 – present",
+            "text": "Clustered randomised field experiment in rural Bihar on son-preference priming and women's bargaining power within the household."
           },
           {
-            "kicker": "Calcutta Research Group and Know Your Neighbour · 2025",
-            "title": "Continuing Persecution of Bengali-Speaking Migrant Workers",
-            "text": "Research and advocacy initiative documenting harassment, detention, and citizenship-related vulnerability of Bengali-speaking migrant workers across Indian states. Compiled field evidence, incident reports, and legal references. The press intervention received significant media and policy attention.",
-            "links": []
+            "title": "Research Associate",
+            "kicker": "SABAR Institute and Know Your Neighbour, Kolkata · 2024 – present",
+            "text": "Survey design, coordination, analysis and enumerator training (at 12 colleges and universities in Kolkata) for the field studies below."
+          }
+        ]
+      },
+      {
+        "title": "Field research",
+        "items": [
+          {
+            "title": "Toilet access for women and trans/queer persons in Kolkata",
+            "kicker": "SABAR Institute and Azad Foundation · 2024–25",
+            "text": "7,616 respondents. Research team: survey design, enumerator training and analysis.",
+            "links": [
+              {
+                "label": "Report",
+                "url": "https://drive.google.com/file/d/1Yg8Znqj83_I9zZDfHvpz1RR7IvpWwDeP/view"
+              }
+            ]
           },
           {
-            "kicker": "Know Your Neighbour and Sabar Institute · 2025",
-            "title": "Status of Education in Metiabruz, Kolkata",
-            "text": "Neighbourhood-level education study based on more than 2,500 observations covering enrolment, dropout risks, gendered constraints, and household expenditure on education in a marginalised urban minority locality. Produced actionable evidence for targeted scholarships and school-support programmes.",
-            "links": []
+            "title": "Out-migration in West Bengal",
+            "kicker": "SABAR Institute and Know Your Neighbour · 2025",
+            "text": "7,500+ households; trained 130+ student enumerators. Research team: survey design, enumerator training and analysis.",
+            "links": [
+              {
+                "label": "Report",
+                "url": "https://drive.google.com/file/d/1DBYdfHNh2whobVdHCgid3Ay7CeIeeRnc/view"
+              }
+            ]
           },
           {
-            "kicker": "Sabar Institute · 2025",
-            "title": "Reading Habits in Middle Schoolers",
-            "text": "School-based study covering more than 4,300 students examining non-curricular reading, library access, home reading environments, and screen exposure. Generated evidence for low-cost school interventions to strengthen reading culture and foundational literacy.",
-            "links": []
+            "title": "Schooling in Metiabruz, Kolkata",
+            "kicker": "Know Your Neighbour and SABAR Institute · 2025",
+            "text": "2,500+ observations on enrolment, dropout and education spending."
+          },
+          {
+            "title": "Reading habits of middle-school students",
+            "kicker": "SABAR Institute · 2025",
+            "text": "4,300+ students.",
+            "links": [
+              {
+                "label": "Report",
+                "url": "https://drive.google.com/file/d/1MBY4pKdcSrz4SjZ2YTLINOGYoJ0xDOi2/view"
+              }
+            ]
+          },
+          {
+            "title": "Harassment and detention of Bengali-speaking migrant workers",
+            "kicker": "With Calcutta Research Group and Know Your Neighbour · 2025"
+          },
+          {
+            "title": "Pre-recruitment survey of police constable trainees",
+            "kicker": "West Bengal Minorities' Development & Finance Corporation · 2024"
+          }
+        ]
+      },
+      {
+        "title": "Policy briefs and guides",
+        "items": [
+          {
+            "title": "The Invisible Last Mile: Why SBM-U Must Count Access, Not Just Assets, for Women, Trans and Queer Informal Workers",
+            "kicker": "Policy brief (lead author, with five co-authors) · IEG–IHD Workshop on Digitalising Welfare, 2026"
+          },
+          {
+            "title": "Kobo Toolbox Handbook: A Practical Guide for Survey Design, Data Collection, and Management",
+            "kicker": "SABAR Institute · 2025",
+            "links": [
+              {
+                "label": "Handbook",
+                "url": "https://drive.google.com/file/d/1U2HcoF9sh7ehZCVmj8JUtHtH80ibXa8N/view"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Course projects",
+        "items": [
+          {
+            "title": "Contractualisation and Wages in Indian Manufacturing",
+            "kicker": "ECO-5401 Econometrics, Ashoka University · 2026",
+            "text": "IV study using ASI 2023–24 firm data."
+          },
+          {
+            "title": "Forecasting India's GVA in Agriculture and Services",
+            "kicker": "ECO-3401 Data Analytics & Machine Learning, Ashoka University · 2026",
+            "text": "SARIMAX versus a machine-learning ensemble."
+          },
+          {
+            "title": "Decision Under Uncertainty: CricPredAI, an IPL Match Simulator",
+            "kicker": "ECO-6810 Computational Thinking & AI for Economists, Ashoka University · 2026",
+            "text": "Ball-by-ball XGBoost model deployed as a web app.",
+            "links": [
+              {
+                "label": "App",
+                "url": "https://cricpredai.streamlit.app/"
+              },
+              {
+                "label": "Code",
+                "url": "https://github.com/annay-de/Decision-under-uncertainty-ML-predictor"
+              }
+            ]
           }
         ]
       }
@@ -70,6 +154,17 @@
   "teaching": {
     "title": "Teaching & Training",
     "sections": [
+      {
+        "title": "Graduate assistantship",
+        "items": [
+          {
+            "title": "Spatial Economics (ECO-3509, undergraduate)",
+            "kicker": "Graduate Assistant to Prof. Priyam Verma · Ashoka University · Monsoon 2026",
+            "text": "Prepared the course's MATLAB and QGIS teaching materials, including a MATLAB workshop designed from scratch (slides, practical scripts and lecture plan).",
+            "links": []
+          }
+        ]
+      },
       {
         "title": "Workshop instructor",
         "items": [
@@ -128,97 +223,50 @@
     ]
   },
   "writings": {
-    "title": "Writings & Publications",
+    "title": "Writing",
     "sections": [
       {
-        "title": "Publications",
+        "title": "Public writing",
         "items": [
           {
-            "kicker": "With Dr Sajal Jana · Journal of Agricultural Development and Policy · Accepted / Forthcoming",
-            "title": "Instability and Growth Dynamics in West Bengal's Foodgrain Sector",
-            "links": []
-          },
-          {
-            "kicker": "The Extraordinaire, Volume 2 · Hult Prize, St. Xavier's College · 2025",
-            "title": "Capitalocentrism Driven Gentrification: A Critique Through the Lens of Social Economics",
-            "links": []
-          }
-        ]
-      },
-      {
-        "title": "Other writings",
-        "items": [
-          {
-            "kicker": "Asia in Global Affairs",
-            "title": "The Great Asian Dilemma: Economic Boom or Environmental Doom",
+            "title": "Entertainment is the New Oil and Asia is the Middle East",
+            "kicker": "*Asia in Global Affairs* · August 2024",
             "links": [
               {
-                "label": "Link",
-                "url": "https://www.asiainglobalaffairs.in/reflections/the-great-asian-dilemma-economic-boom-or-environmental-doom/"
+                "label": "Read",
+                "url": "https://www.asiainglobalaffairs.in/reflections/entertainment-is-the-new-oil-and-all-of-asia-is-the-middle-east/"
               }
             ]
           },
           {
-            "kicker": "Asia in Global Affairs",
             "title": "Asia's Tryst with the Female Labour Force: Indices, Geopolitics, Revolutions, and Developments",
+            "kicker": "*Asia in Global Affairs* · June 2024",
             "links": [
               {
-                "label": "Link",
+                "label": "Read",
                 "url": "https://www.asiainglobalaffairs.in/reflections/asias-tryst-with-the-female-labour-force-indices-geopolitics-revolutions-and-developments/"
               }
             ]
           },
           {
-            "kicker": "Asia in Global Affairs",
-            "title": "Beyond Lens & Beyond Borders: Oppenheimer and the Asian Narratives",
+            "title": "The Great Asian Dilemma: Economic Boom or Environmental Doom",
+            "kicker": "*Asia in Global Affairs* · April 2024",
             "links": [
               {
-                "label": "Link",
+                "label": "Read",
+                "url": "https://www.asiainglobalaffairs.in/reflections/the-great-asian-dilemma-economic-boom-or-environmental-doom/"
+              }
+            ]
+          },
+          {
+            "title": "Beyond Lens & Beyond Borders: Oppenheimer and the Asian Narratives",
+            "kicker": "*Asia in Global Affairs* · February 2024",
+            "links": [
+              {
+                "label": "Read",
                 "url": "https://www.asiainglobalaffairs.in/reflections/beyond-lens-beyond-borders-oppenheimer-and-the-asian-narratives/"
               }
             ]
-          },
-          {
-            "kicker": "Asia in Global Affairs",
-            "title": "Entertainment is the New Oil and Asia is the Middle East",
-            "links": [
-              {
-                "label": "Link",
-                "url": "https://www.asiainglobalaffairs.in/reflections/entertainment-is-the-new-oil-and-all-of-asia-is-the-middle-east/"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Data enumeration handbook",
-        "items": [
-          {
-            "kicker": "Sabar Institute · 2025",
-            "title": "Kobo Toolbox Handbook: A Practical Guide for Survey Design, Data Collection, and Management",
-            "links": [
-              {
-                "label": "Link",
-                "url": "https://drive.google.com/file/d/1U2HcoF9sh7ehZCVmj8JUtHtH80ibXa8N/view"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Media",
-        "items": [
-          {
-            "title": "The Hindu",
-            "text": "Quoted in *The Hindu* on funding constraints and neglect of heritage sites in Bengal and Sikkim."
-          },
-          {
-            "title": "The Telegraph",
-            "text": "Wrote in *The Telegraph* regarding the National Sample Survey data analysis using R workshop."
-          },
-          {
-            "title": "The Telegraph Edugraph",
-            "text": "Wrote in *The Telegraph Edugraph* regarding Ecomatrix, and was quoted regarding Econverge, Scottish Church College."
           }
         ]
       }

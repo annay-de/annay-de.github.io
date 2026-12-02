@@ -21,8 +21,7 @@
   const PAGE_KEYS = [
     { key: "projects", label: "Research" },
     { key: "teaching", label: "Teaching" },
-    { key: "writings", label: "Writings" },
-    { key: "more", label: "More" }
+    { key: "writings", label: "Writing" }
   ];
 
   const state = {
@@ -198,6 +197,38 @@
     } finally {
       if (busyButton) busyButton.disabled = false;
     }
+  }
+
+  /* Overwrite (or create) a binary file at a fixed path in the repo. */
+  function replaceRepoFile(path, file, message) {
+    return new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onerror = () => reject(new Error("Could not read the file."));
+      reader.onload = async () => {
+        try {
+          const base64 = String(reader.result).split(",")[1];
+          let sha = null;
+          try {
+            const existing = await api(
+              "/repos/" + REPO_OWNER + "/" + REPO_NAME + "/contents/" + path + "?ref=" + encodeURIComponent(state.branch)
+            );
+            sha = existing.sha;
+          } catch (error) {
+            if (error.status !== 404) throw error;
+          }
+          const body = { message: message, content: base64, branch: state.branch };
+          if (sha) body.sha = sha;
+          await api("/repos/" + REPO_OWNER + "/" + REPO_NAME + "/contents/" + path, {
+            method: "PUT",
+            body: JSON.stringify(body)
+          });
+          resolve(path);
+        } catch (error) {
+          reject(error);
+        }
+      };
+      reader.readAsDataURL(file);
+    });
   }
 
   function uploadImage(file) {
@@ -689,6 +720,9 @@
       field("Meta line (small grey line below, optional)", textInput(item.meta, "e.g. “Since 2025”", (value) => {
         item.meta = value;
       })),
+      field("Status tag (optional, e.g. “Forthcoming”, “Under review”)", textInput(item.status, "", (value) => {
+        item.status = value.trim();
+      })),
       field(
         "Links (Label | URL, one per line — no URL = not shown). Group into a dropdown with “Group > Label | URL”, e.g. “Slides > MATLAB | https://…”. Add “| button” for the animated pill.",
         textArea(linksValue, 3, "Slides > MATLAB basics | https://…\nSlides > QGIS mapping | https://…\nMaterials > Drive folder | https://…", (value) => {
@@ -937,7 +971,7 @@
     ];
 
     panel.appendChild(
-      el("p", { class: "panel-hint", text: "Navigation bar labels, the CV embed, and the footer, shared by every page." })
+      el("p", { class: "panel-hint", text: "Navigation bar labels, the CV PDF, and the footer, shared by every page." })
     );
 
     const navCard = el("div", { class: "admin-card section-card" });
@@ -954,12 +988,11 @@
     );
     const labelDefs = [
       ["home", "Home tab"],
-      ["teaching", "Teaching tab"],
-      ["cv", "CV tab"],
-      ["writings", "Writings tab"],
       ["projects", "Research tab"],
-      ["blog", "Blog tab"],
-      ["more", "More tab"]
+      ["teaching", "Teaching tab"],
+      ["writings", "Writing tab"],
+      ["cv", "CV tab"],
+      ["blog", "Blog tab"]
     ];
     for (let i = 0; i < labelDefs.length; i += 2) {
       const pair = labelDefs.slice(i, i + 2).map(([key, label]) =>
@@ -973,10 +1006,47 @@
 
     const cvCard = el("div", { class: "admin-card section-card" });
     cvCard.appendChild(el("h3", { class: "editor-title", text: "CV page" }));
+    site.cv.pdf = site.cv.pdf || "assets/Annay_De_CV.pdf";
     cvCard.appendChild(
-      field("Google Drive embed URL (share the PDF, then use its /preview link)", textInput(site.cv.embedUrl, "https://drive.google.com/file/d/…/preview", (value) => {
-        site.cv.embedUrl = value;
-      }))
+      el("p", {
+        class: "panel-hint",
+        text: "The CV is a PDF in the repo. Keep the same file name forever: to update it, use “Replace CV PDF”, which overwrites the file so every existing link keeps working. Then update the date below and save."
+      })
+    );
+    cvCard.appendChild(
+      fieldRow([
+        field("CV PDF path (in the repo)", textInput(site.cv.pdf, "assets/Annay_De_CV.pdf", (value) => {
+          site.cv.pdf = value.trim();
+        })),
+        field("“Last updated” text", textInput(site.cv.updated, "December 2026", (value) => {
+          site.cv.updated = value.trim();
+        }))
+      ])
+    );
+    const cvFile = el("input", { type: "file", accept: "application/pdf", hidden: "hidden" });
+    cvFile.addEventListener("change", async () => {
+      const file = cvFile.files && cvFile.files[0];
+      cvFile.value = "";
+      if (!file) return;
+      if (file.type !== "application/pdf") {
+        setStatus("Please choose a PDF file.", "error");
+        return;
+      }
+      if (!window.confirm("Overwrite " + site.cv.pdf + " with “" + file.name + "”? This commits immediately.")) return;
+      setStatus("Uploading CV…", "info");
+      try {
+        await replaceRepoFile(site.cv.pdf, file, "Update CV PDF");
+        setStatus("CV replaced. Remember to update the “Last updated” text and save site settings.", "ok");
+      } catch (error) {
+        setStatus("CV upload failed: " + error.message, "error");
+      }
+    });
+    cvCard.appendChild(
+      el("div", { class: "admin-actions" }, [
+        el("button", { class: "btn ghost", type: "button", text: "Replace CV PDF", onclick: () => cvFile.click() }),
+        el("a", { class: "btn ghost", href: site.cv.pdf, target: "_blank", rel: "noopener", text: "View current CV" }),
+        cvFile
+      ])
     );
     panel.appendChild(cvCard);
 

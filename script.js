@@ -358,7 +358,9 @@
        publication list. */
     return (
       '<article class="publication-item">' +
-      "<h3>" + formatInline(item.title || "") + "</h3>" +
+      "<h3>" + formatInline(item.title || "") +
+      (item.status ? ' <span class="status-tag">' + escapeHtml(item.status) + "</span>" : "") +
+      "</h3>" +
       (item.kicker ? '<div class="publication-meta">' + formatInline(item.kicker) + "</div>" : "") +
       (item.meta ? '<div class="list-meta">' + formatInline(item.meta) + "</div>" : "") +
       paragraphs +
@@ -472,7 +474,12 @@
               })
               .join("");
             const bio = (home.bio || []).map((part) => "<p>" + formatInline(part) + "</p>").join("");
-            copyEl.innerHTML = "<h1>" + formatInline(home.heading || "") + "</h1>" + roles + bio;
+            const cvUrl = (data.cv && data.cv.pdf) || (home.cvLink && home.cvLink.url) || "";
+            const cvLink = cvUrl
+              ? '<p class="home-actions"><a class="cv-btn" href="' + escapeHtml(cvUrl) + '">' +
+                escapeHtml((home.cvLink && home.cvLink.label) || "CV (PDF)") + "</a></p>"
+              : "";
+            copyEl.innerHTML = "<h1>" + formatInline(home.heading || "") + "</h1>" + roles + bio + cvLink;
           }
           if (home.portrait) {
             const img = document.querySelector(".portrait-card img");
@@ -493,11 +500,16 @@
           if (workHeading && home.endeavoursTitle) workHeading.textContent = home.endeavoursTitle;
         }
 
-        if (page === "cv" && data.cv && data.cv.embedUrl) {
+        /* CV page: the PDF lives in the repo at a fixed path; site.json can
+           point elsewhere and carries the "Last updated" text. */
+        if (page === "cv" && data.cv) {
+          const pdf = data.cv.pdf || "assets/Annay_De_CV.pdf";
           const frame = document.querySelector(".cv-frame");
-          if (frame && frame.getAttribute("src") !== data.cv.embedUrl) {
-            frame.setAttribute("src", data.cv.embedUrl);
-          }
+          const src = pdf + "#view=FitH";
+          if (frame && frame.getAttribute("src") !== src) frame.setAttribute("src", src);
+          document.querySelectorAll(".cv-btn").forEach((btn) => btn.setAttribute("href", pdf));
+          const updated = document.querySelector(".cv-updated");
+          if (updated && data.cv.updated) updated.textContent = "Last updated: " + data.cv.updated;
         }
       })
       .catch(() => {});
