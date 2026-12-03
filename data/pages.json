@@ -300,7 +300,7 @@
                 "title": "CricPredAI",
                 "meta": "Live app · IPL match simulator",
                 "url": "https://cricpredai.streamlit.app/",
-                "image": "assets/cricpredai.jpg"
+                "image": "assets/cricpredai-ball.jpg"
               }
             ]
           }
