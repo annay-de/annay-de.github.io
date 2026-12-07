@@ -12,5 +12,5 @@
   "fx_date": "2026-12-04",
   "fx_source": "Frankfurter / ECB reference rate",
   "formula": "0.02 x (CPI_latest / CPI_March1926) x USD/INR",
-  "updated": "2026-12-06T07:53:09Z"
+  "updated": "2026-12-07T08:40:13Z"
 }
