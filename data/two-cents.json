@@ -1,6 +1,6 @@
 {
-  "label": "₹34.74",
-  "inr": 34.7367,
+  "label": "₹34.77",
+  "inr": 34.7745,
   "usd": 0.377573,
   "base_usd": 0.02,
   "base_period": "March 1926",
@@ -8,9 +8,9 @@
   "cpi": 336.04,
   "cpi_month": "November 2026",
   "cpi_source": "BLS CPI-U CUUR0000SA0 (api.bls.gov)",
-  "usd_inr": 92.0,
-  "fx_date": "2026-12-15",
+  "usd_inr": 92.1,
+  "fx_date": "2026-12-16",
   "fx_source": "Frankfurter / ECB reference rate",
   "formula": "0.02 x (CPI_latest / CPI_March1926) x USD/INR",
-  "updated": "2026-12-16T11:49:21Z"
+  "updated": "2026-12-17T06:14:42Z"
 }
