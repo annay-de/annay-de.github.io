@@ -55,7 +55,7 @@
             "links": [
               {
                 "label": "App",
-                "url": "https://cricpredai.streamlit.app/"
+                "url": "https://cricpredai.onrender.com/"
               },
               {
                 "label": "Code",
@@ -298,9 +298,9 @@
             "slides": [
               {
                 "title": "CricPredAI",
-                "meta": "Live app · IPL match simulator",
-                "url": "https://cricpredai.streamlit.app/",
-                "image": "assets/cricpredai-ball.jpg"
+                "meta": "Live site · IPL simulator and auction game",
+                "url": "https://cricpredai.onrender.com/",
+                "image": "assets/cricpredai-site.jpg"
               }
             ]
           }
